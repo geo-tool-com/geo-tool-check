@@ -38,8 +38,7 @@ npx geo-tool-check example.com
   <img src="docs/assets/cli-demo.png" alt="Real run against www.geo-tool.com/en: 91/100 Excellent, 2047 words in 231 ms - directAnswers 25/25, structure 14/20, schemaMarkup 15/15, citations 12/15, multimedia 5/5, platformSpecific 20/20; one finding: no table for comparison questions" width="100%" />
 </p>
 
-> [!IMPORTANT]
-> **Everything runs on your machine.** No account, no API key, no telemetry. Nothing is ever sent to geo-tool.com. The scoring engine in `src/core/` is vendored byte-identical from the free [website audit on geo-tool.com](https://www.geo-tool.com/en/geo-score), so local CLI, MCP, website, and browser extension always produce the exact same score.
+> [!IMPORTANT] > **Everything runs on your machine.** No account, no API key, no telemetry. Nothing is ever sent to geo-tool.com. The scoring engine in `src/core/` is vendored byte-identical from the free [website audit on geo-tool.com](https://www.geo-tool.com/en/geo-score), so local CLI, MCP, website, and browser extension always produce the exact same score.
 
 ## 100-Point AI Readiness Engine & Surfaces
 
